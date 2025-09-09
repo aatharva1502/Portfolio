@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atharva Deshpande | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #0d0d0d;
+      color: #f2f2f2;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    a {
+      text-decoration: none;
+      color: #66ccff;
+      transition: color 0.3s ease;
+    }
+    a:hover {
+      color: #ffcc66;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #1a1a1a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    }
+    header h1 {
+      font-size: 1.5rem;
+      color: #66ccff;
+    }
+    nav ul {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease-out;
+    }
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #home h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    #home p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+    #home img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      border: 4px solid #66ccff;
+      transition: transform 0.4s ease;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(102,204,255,0.6);
+    }
+    #home img:hover {
+      transform: scale(1.08) rotate(2deg);
+    }
+
+    #about, #experience, #projects, #skills, #contact h2 {
+      font-size: 2rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 0 25px rgba(255,204,102,0.5);
+    }
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: #ffcc66;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.5rem 0;
+      border: none;
+      border-radius: 5px;
+    }
+    form input, form textarea {
+      background: #262626;
+      color: #f2f2f2;
+    }
+    form button {
+      background: #66ccff;
+      color: #0d0d0d;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    form button:hover {
+      background: #ffcc66;
+    }
+
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .typing {
+      border-right: 3px solid #66ccff;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      animation: typing 4s steps(40, end) forwards, blink 0.8s infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    @keyframes blink {
+      0%, 100% { border-color: transparent }
+      50% { border-color: #66ccff; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Atharva Deshpande</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2 class="typing">Hi, I'm Atharva 👋</h2>
+    <p>A Computer Science student at SRM AP, passionate about Python, Django, SQL, web technologies, and game development.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Science Engineering student at SRM University, AP, with a strong passion for technology, innovation, and problem-solving. Over the past few years, I have gained hands-on experience in diverse areas of development, including web applications, game development, and data analysis. I thrive on learning new tools and frameworks and applying them to real-world projects.</p>
+    <p>As a <strong>Python Developer</strong>, I have worked with Django and SQL to build scalable applications, optimized databases, and integrated APIs. As a <strong>Web Developer</strong>, I enjoy crafting modern, responsive, and visually appealing websites using HTML, CSS, JavaScript, and frameworks like React. My time as a <strong>Game Developer</strong> at Next Tech Lab has further honed my ability to work on interdisciplinary projects and innovate through research and collaboration.</p>
+    <p>Beyond academics and work, I am enthusiastic about hackathons, open-source contributions, and continuously improving my technical and creative skills. I believe in building solutions that are not just functional but also impactful, user-friendly, and future-ready.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>Python Developer</h3>
+        <p><strong>TechnoBase IT Solutions (Dec 2024 – Present)</strong><br>
+        Built web apps with Python, Django, SQL. Developed optimized databases, RESTful APIs, and integrated services.</p>
+      </div>
+      <div class="card">
+        <h3>Web Developer</h3>
+        <p><strong>Null Class (Aug 2024 – Sep 2024)</strong><br>
+        Designed responsive websites using HTML, CSS, JS, React, Angular. Managed debugging and CMS content.</p>
+      </div>
+      <div class="card">
+        <h3>Game Developer</h3>
+        <p><strong>Next Tech Lab, SRM AP (Oct 2023 – Present)</strong><br>
+        Conducted research, collaborated across disciplines, built solutions, and represented the lab in hackathons.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>International Debt Analysis</h3>
+        <p>Analyzed global debt trends using data analysis & visualization. <a href="https://github.com/aatharva1502/International_Debt_Analysis">View Project</a></p>
+      </div>
+      <div class="card">
+        <h3>College Management System</h3>
+        <p>Python + Django + SQL project with role-based access and authentication. <a href="https://github.com/aatharva1502">View Project</a></p>
+      </div>
+      <div class="card">
+        <h3>3D Endless Runner Game</h3>
+        <p>A Unity project featuring immersive gameplay and performance optimization.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p><strong>Programming:</strong> C, C++ (OOPS), Python, Java<br>
+       <strong>Web:</strong> HTML, CSS, JavaScript, Django<br>
+       <strong>Database:</strong> SQL<br>
+       <strong>Other:</strong> Game Development, Microsoft Excel</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📍 Nagpur, India</p>
+    <p>📧 <a href="mailto:datharva2003@gmail.com">datharva2003@gmail.com</a></p>
+    <p>🔗 <a href="https://linkedin.com/in/aatharvadeshpande/">LinkedIn</a> | <a href="https://github.com/aatharva1502">GitHub</a></p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Atharva Deshpande. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Section reveal on scroll
+    const sections = document.querySelectorAll('section');
+    const revealOnScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < trigger) sec.classList.add('show');
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+</body>
+</html>
